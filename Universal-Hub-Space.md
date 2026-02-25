@@ -1,5 +1,3 @@
-# Universal Hub Space
-
 The Universal Hub Space (UHS) is the core abstraction that makes Tessera architecture-agnostic. It's a shared 2048-dimensional latent space that any model can project into and out of.
 
 ---
