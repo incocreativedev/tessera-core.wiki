@@ -1,6 +1,5 @@
 Mode W transfers knowledge at the weight level rather than the activation level. Instead of encoding how a model behaves (activations), it encodes what a model stores (weight statistics and structure).
 
--
 
 ## When to use Mode W
 
