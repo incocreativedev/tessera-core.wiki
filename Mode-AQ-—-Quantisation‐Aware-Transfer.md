@@ -1,3 +1,5 @@
+# Mode AQ — Quantisation-Aware Transfer
+
 Mode AQ extends Mode A with quantisation-aware training for edge deployment. It ensures the knowledge transfer survives INT8/INT4/FP16 quantisation by training the decoder to produce outputs that are already compatible with the target quantisation grid.
 
 ---
