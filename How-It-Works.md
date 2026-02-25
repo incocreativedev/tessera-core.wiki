@@ -1,6 +1,4 @@
-# How It Works
-
-Tessera transfers *how a model behaves* (activation patterns), not *what it stores* (weights). This is what makes it architecture-agnostic — a Transformer can teach a CNN, because both can be described by what their internal layers do when processing data.
+Tessera transfers *how a model behaves* (activation patterns), not *what it stores* (weights). This is what makes it architecture-agnostic — Transformer can teach a CNN, because both can be described by what their internal layers do when processing data.
 
 ---
 
